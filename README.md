@@ -9,7 +9,7 @@
 ╚═╝     ╚═╝  ╚═╝╚═════╝ ╚═╝  ╚═══╝╚═╝  ╚═╝ ╚═════╝  ╚═════╝    ╚═╝   
 ```
 
-<a href="https://github.com/ph3nr00t"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=3000&pause=1000&color=00FF41&background=000000&center=true&vCenter=true&width=700&height=48&lines=ph3nr00t%40archlinux%3A%7E%24+whoami;ph3nr00t%40archlinux%3A%7E%24+sudo+pacman+-S+cybersecurity;ph3nr00t%40archlinux%3A%7E%24+.%2Ffocus+--pentesting;ph3nr00t%40archlinux%3A%7E%24+.%2Fstatus+--learning-in-public" alt="ph3nr00t on Arch Linux: studying cybersecurity and full-stack development, focused on penetration testing" /></a>
+<a href="https://github.com/ph3nr00t"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=3000&pause=1000&color=00FF41&background=000000&center=true&vCenter=true&width=700&height=48&lines=ph3nr00t%40archlinux%3A%7E%24+whoami;ph3nr00t%40archlinux%3A%7E%24+sudo+pacman+-S+cybersecurity full-stack dev;ph3nr00t%40archlinux%3A%7E%24+.%2Ffocus+--pentesting;ph3nr00t%40archlinux%3A%7E%24+.%2Fstatus+--learning-everythingc" alt="ph3nr00t on Arch Linux: studying cybersecurity and full-stack development, focused on penetration testing" /></a>
 
 <br>
 
