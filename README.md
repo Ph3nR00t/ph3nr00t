@@ -73,7 +73,7 @@ Open to learning opportunities, collaboration, and security-minded teams.
 
 <div align="center">
 
-[![Let's talk](https://img.shields.io/badge/LET'S_TALK-ph3nr00t-000000?style=for-the-badge&logo=github&logoColor=ffb000&color=ffb000&labelColor=000000)](https://github.com/ph3nr00t) [![Let's talk](https://img.shields.io/badge/LET'S_TALK-ph3nr00t-000000?style=for-the-badge&logo=Tryhackme&logoColor=2ea44f&color=2ea44f&labelColor=000000)](https://tryhackme.com/p/Ph3nR00t)
+[![Let's talk](https://img.shields.io/badge/LET'S_TALK-ph3nr00t-000000?style=for-the-badge&logo=github&logoColor=ffb000&color=ffb000&labelColor=000000)](https://github.com/ph3nr00t) [![THM](https://img.shields.io/badge/THM-ph3nr00t-000000?style=for-the-badge&logo=Tryhackme&logoColor=2ea44f&color=2ea44f&labelColor=000000)](https://tryhackme.com/p/Ph3nR00t) [![Email](https://img.shields.io/badge/EMAIL-ph3nr00t-000000?style=for-the-badge&logo=protonmail&logoColor=ffb000&color=ffb000&labelColor=000000)](mailto:phenroot@proton.me)
 
 
 
