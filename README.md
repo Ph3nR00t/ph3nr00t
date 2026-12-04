@@ -48,7 +48,7 @@ Studying cybersecurity and full-stack development, with a focus on pentesting. L
 </td>
 <td width="36%" valign="middle" align="center">
 
-<img src="https://avatars.githubusercontent.com/u/364322736?u=fdebc568b8ae2cd66bfa4fb47997bb735a4e7d6f&v=4" width="190" alt="ph3nr00t GitHub avatar" />
+<img src="https://avatars.githubusercontent.com/u/364322736?u=fdebc568b8ae2cd66bfa4fb47997bb735a4e7d6f&v=4" width="300" alt="ph3nr00t GitHub avatar" />
 
 </td>
 </tr>
