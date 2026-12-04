@@ -32,18 +32,15 @@ $ whoami
 ph3nr00t
 
 $ cat profile.txt
-ROLE      Cybersecurity & full-stack dev student
+ROLE      Cybersecurity & Full-stack dev student
 FOCUS     Penetration testing
 LABS      TryHackMe
-LEARNING  HTML · JavaScript · CSS
-STATUS    ● learning and sharing work in public
-ETHICS    authorized targets only
+LEARNING  Everything
+STATUS    ● learning 
 ```
-
+<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:001a05,50:00ff41,100:001a05&section=header" width="100%" alt="" />
 Studying cybersecurity and full-stack development, with a focus on pentesting. Learning how web apps are built is how I learn how they break.
 
-[![GitHub](https://img.shields.io/badge/GITHUB-ph3nr00t-000000?style=for-the-badge&logo=github&logoColor=00ff41&color=00ff41&labelColor=000000)](https://github.com/ph3nr00t)
-[![TryHackMe](https://img.shields.io/badge/TRYHACKME-Ph3nR00t-000000?style=for-the-badge&logo=tryhackme&logoColor=00ff41&color=00ff41&labelColor=000000)](https://tryhackme.com/p/Ph3nR00t)
 
 </td>
 <td width="36%" valign="middle" align="center">
@@ -76,8 +73,8 @@ Open to learning opportunities, collaboration, and security-minded teams.
 
 <div align="center">
 
-[![Let's talk](https://img.shields.io/badge/LET'S_TALK-ph3nr00t-000000?style=for-the-badge&logo=github&logoColor=ffb000&color=ffb000&labelColor=000000)](https://github.com/ph3nr00t)
+[![Let's talk](https://img.shields.io/badge/LET'S_TALK-ph3nr00t-000000?style=for-the-badge&logo=github&logoColor=ffb000&color=ffb000&labelColor=000000)](https://github.com/ph3nr00t) [![Let's talk](https://img.shields.io/badge/LET'S_TALK-ph3nr00t-000000?style=for-the-badge&logo=Tryhackme&logoColor=2ea44f&color=2ea44f&labelColor=000000)](https://tryhackme.com/p/Ph3nR00t)
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=2500&pause=2500&color=00FF41&background=000000&center=true&vCenter=true&width=480&height=40&lines=%24+echo+%22thanks+for+stopping+by%22;%24+exit+0" alt="exit 0" />
+
 
 </div>
