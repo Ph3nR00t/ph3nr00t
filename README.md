@@ -78,6 +78,4 @@ Open to learning opportunities, collaboration, and security-minded teams.
 
 [![Let's talk](https://img.shields.io/badge/LET'S_TALK-ph3nr00t-000000?style=for-the-badge&logo=github&logoColor=ffb000&color=ffb000&labelColor=000000)](https://github.com/ph3nr00t)
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=2500&pause=2500&color=00FF41&background=000000&center=true&vCenter=true&width=480&height=40&lines=%24+echo+%22thanks+for+stopping+by%22;%24+exit+0" alt="exit 0" />
-
 </div>
