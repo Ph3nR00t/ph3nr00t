@@ -1,20 +1,3 @@
-**## Hi there 👋
-
-<!--
-**Ph3nR00t/ph3nr00t** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-**<div align="center">
 
 ```
 ██████╗ ██╗  ██╗██████╗ ███╗   ██╗██████╗  ██████╗  ██████╗ ████████╗
@@ -76,8 +59,6 @@ $ scan --quick
 [02] FOCUS          Penetration testing
 [03] PRACTICE       TryHackMe labs
 [04] LEARNING       Everything
-[05] PUBLIC PROOF   1 repository  ::  0 stars
-[06] MOMENTUM       3 contributions  ::  1 active day
 ```
 
 <img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:001a05,50:00ff41,100:001a05&section=header" width="100%" alt="" />
