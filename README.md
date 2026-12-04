@@ -60,6 +60,8 @@ $ scan --quick
 [02] FOCUS          Penetration testing
 [03] PRACTICE       TryHackMe labs
 [04] LEARNING       Everything
+[05] PUBLIC PROOF   1 repository  ::  0 stars
+[06] MOMENTUM       3 contributions  ::  1 active day
 ```
 
 <img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:001a05,50:00ff41,100:001a05&section=header" width="100%" alt="" />
