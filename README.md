@@ -14,10 +14,9 @@
 <br>
 
 ![STATUS](https://img.shields.io/badge/STATUS-ONLINE-00ff41?style=for-the-badge&labelColor=000000)
-![FOCUS](https://img.shields.io/badge/FOCUS-PENTESTING-00ff41?style=for-the-badge&labelColor=000000)
-![STUDYING](https://img.shields.io/badge/STUDYING-CYBERSECURITY-00ff41?style=for-the-badge&labelColor=000000)
-![STUDYING](https://img.shields.io/badge/STUDYING-FULL--STACK_DEV-00ff41?style=for-the-badge&labelColor=000000)
-![MODE](https://img.shields.io/badge/MODE-LEARNING_IN_PUBLIC-ffb000?style=for-the-badge&labelColor=000000)
+![FOCUS](https://img.shields.io/badge/FOCUS-PENTESTING-A14646?style=for-the-badge&labelColor=000000)
+![STUDYING](https://img.shields.io/badge/STUDYING-EVERYTHING-4C2365?style=for-the-badge&labelColor=000000)
+![MODE](https://img.shields.io/badge/MODE-LEARNING_IN_PROGRESS-ffb000?style=for-the-badge&labelColor=000000)
 
 </div>
 
@@ -73,7 +72,7 @@ Open to learning opportunities, collaboration, and security-minded teams.
 
 <div align="center">
 
-[![Let's talk](https://img.shields.io/badge/LET'S_TALK-ph3nr00t-000000?style=for-the-badge&logo=github&logoColor=ffb000&color=ffb000&labelColor=000000)](https://github.com/ph3nr00t) [![THM](https://img.shields.io/badge/THM-ph3nr00t-000000?style=for-the-badge&logo=Tryhackme&logoColor=2ea44f&color=2ea44f&labelColor=000000)](https://tryhackme.com/p/Ph3nR00t) [![Email](https://img.shields.io/badge/EMAIL-ph3nr00t-000000?style=for-the-badge&logo=protonmail&logoColor=ffb000&color=ffb000&labelColor=000000)](mailto:phenroot@proton.me)
+[![Let's talk](https://img.shields.io/badge/LET'S_TALK-ph3nr00t-000000?style=for-the-badge&logo=github&logoColor=ffb000&color=ffb000&labelColor=000000)](https://github.com/ph3nr00t) [![THM](https://img.shields.io/badge/THM-ph3nr00t-000000?style=for-the-badge&logo=Tryhackme&logoColor=2ea44f&color=2ea44f&labelColor=000000)](https://tryhackme.com/p/Ph3nR00t) [![Email](https://img.shields.io/badge/EMAIL-ph3nr00t-000000?style=for-the-badge&logo=protonmail&logoColor=ffb000&color=ffb000&labelColor=52366F)](mailto:phenroot@proton.me)
 
 
 
