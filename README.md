@@ -38,13 +38,13 @@ LEARNING  Everything
 STATUS    ● learning 
 ```
 <img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:001a05,50:00ff41,100:001a05&section=header" width="100%" alt="" />
-Studying cybersecurity and full-stack development, with a focus on pentesting. Learning how web apps are built is how I learn how they break.
+I'm <b>Ph3nR00t</b> (also written <b>ph3nr00t</b>), a student studying cybersecurity and full-stack development, with a focus on pentesting.<br><br><i>Learning how web apps are built is how I learn how they break.</i>
 
 
 </td>
 <td width="36%" valign="middle" align="center">
 
-<img src="https://avatars.githubusercontent.com/u/364322736?u=fdebc568b8ae2cd66bfa4fb47997bb735a4e7d6f&v=4" width="300" alt="ph3nr00t GitHub avatar" />
+<img src="https://avatars.githubusercontent.com/u/364322736?u=fdebc568b8ae2cd66bfa4fb47997bb735a4e7d6f&v=4" width="300" alt="Ph3nR00t GitHub avatar" />
 
 </td>
 </tr>
@@ -57,7 +57,7 @@ $ scan --quick
 
 [01] ROLE           Cybersecurity & full-stack dev student
 [02] FOCUS          Penetration testing
-[03] PRACTICE       TryHackMe labs
+[03] PRACTICE       TryHackMe
 [04] LEARNING       Everything
 ```
 
@@ -65,7 +65,7 @@ $ scan --quick
 
 ```bash
 $ connect --next-build
-Open to learning opportunities, collaboration, and security-minded teams.
+Open to learning opportunities, collaboration, and meeting new people.
 ```
 
 <img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:001a05,50:00ff41,100:001a05&section=header" width="100%" alt="" />
