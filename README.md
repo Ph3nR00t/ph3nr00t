@@ -35,7 +35,7 @@ ROLE      Cybersecurity & Full-stack dev student
 FOCUS     Penetration testing
 LABS      TryHackMe
 LEARNING  Everything
-STATUS    ● learning 
+STATUS    ● Learning 
 ```
 <img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:001a05,50:00ff41,100:001a05&section=header" width="100%" alt="" />
 I'm <b>Ph3nR00t</b> (also written <b>phen</b>), a student studying cybersecurity and full-stack development, with a focus on pentesting.<br><br><i>Learning how web apps are built is how I learn how they break.</i>
